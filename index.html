@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An interactive p5.js artwork about evidence, fragmented memory, and SDG 5.2.">
+    <title>What Do They Look Like?</title>
+    <!-- Local p5.js copy: this keeps the artwork working without a CDN connection. -->
+    <script src="p5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main id="artwork" aria-label="Memory Reconstruction interactive artwork">
+      <div id="canvas-frame">
+        <div id="sketch-holder"></div>
+        <button id="evidence-button" type="button" aria-pressed="false">
+          Access<br>recorded<br>evidence
+        </button>
+      </div>
+    </main>
+    <script src="sketch.js"></script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+/* The canvas always keeps the experiment's 1920 × 1080 (16:9) proportions. */
+:root {
+  background: #efeee9;
+  color: #151515;
+  font-family: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; overflow: hidden; }
+
+#artwork {
+  align-items: center;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  width: 100vw;
+}
+
+#canvas-frame {
+  height: min(100vh, calc(100vw * 9 / 16));
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+}
+
+#sketch-holder, #sketch-holder canvas {
+  display: block;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* This real HTML button remains keyboard-accessible over the p5 canvas. */
+#evidence-button {
+  background: #efeee9;
+  border: 3px solid #f02218;
+  bottom: 6.1%;
+  color: #151515;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: clamp(10px, 1.05vw, 20px);
+  font-stretch: condensed;
+  font-weight: 800;
+  line-height: 0.94;
+  padding: 0.55em 0.65em;
+  position: absolute;
+  right: 3.5%;
+  text-transform: uppercase;
+}
+
+#evidence-button:hover, #evidence-button[aria-pressed="true"] {
+  background: #f02218;
+  color: #efeee9;
+}
+
+#evidence-button:focus-visible { outline: 3px solid #164bff; outline-offset: 4px; }
